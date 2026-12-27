@@ -4,6 +4,28 @@ Bu belge, **Grup25AR** ([https://github.com/TH3BD/AR-proje](https://github.com/T
 
 ---
 
+## 0. Güncel Durum: Kristal Bahçesi
+
+> Aşağıdaki bölümler projenin ilk halini (dokununca kırmızı küp koyan demo) anlatır. Çeliştikleri yerde bu bölüm geçerlidir.
+
+Zemine dokununca kristal ekilir, kristal büyüyüp parlayınca dokunarak toplanır. Art arda toplama 5 kata kadar kombo verir.
+
+| Dosya | Görev |
+|---|---|
+| `Assets/Scriptler/DokunYerlestir.cs` | Dokunma, ekme, toplama, puan ve kombo. Farede de çalışır, arayüze basınca kristal ekmez. |
+| `Assets/Scriptler/Kristal.cs` | Tek kristalin büyümesi, parlaması ve yok oluşu. |
+| `Assets/Scriptler/OyunYoneticisi.cs` | 60 saniyelik süreli mod, geri sayım ve sonuç ekranı. |
+| `Assets/Scriptler/Rekorlar.cs` | En iyi 5 puan (`PlayerPrefs`). |
+| `Assets/Scriptler/EfektYoneticisi.cs` | Parçacıklar, uçan puan yazıları ve sesler. |
+| `Assets/Scriptler/ArayuzYoneticisi.cs` | Puan, ipuçları ve uyarı yazıları. |
+| `Assets/Scriptler/Palet.cs` | Oyundaki bütün renkler. |
+
+- **Altın kristal:** %8 ihtimalle çıkar, 5 kat puan verir, 5 saniye içinde toplanmazsa solar. Süreli modda 3 saniye ekler.
+- **Editörde test:** XR Simulation açıktır. Sağ tık + fare ile bakılır, WASD ile gezilir, sol tık ile dokunulur.
+- **Android:** Paket adı `com.grup25.ar`, ekran dikeye kilitli.
+
+---
+
 ## 1. Proje Özeti
 
 - **Proje Adı:** `Grup25AR`
